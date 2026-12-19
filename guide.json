@@ -1,14 +1,8 @@
 {
-  "generatedAt": "2026-12-18T22:47:55.221574Z",
+  "generatedAt": "2026-12-19T02:10:24.878430Z",
   "source": "EPGShare01 US2 + ErsatzTV",
   "channels": {
     "freeform": [
-      {
-        "title": "Home Alone",
-        "subtitle": "",
-        "start": "2026-12-18T19:00:00Z",
-        "stop": "2026-12-18T21:25:00Z"
-      },
       {
         "title": "Home Alone 2: Lost in New York",
         "subtitle": "",
@@ -128,27 +122,15 @@
         "subtitle": "",
         "start": "2026-12-19T21:40:00Z",
         "stop": "2026-12-20T00:20:00Z"
+      },
+      {
+        "title": "The Santa Clause",
+        "subtitle": "",
+        "start": "2026-12-20T00:20:00Z",
+        "stop": "2026-12-20T02:30:00Z"
       }
     ],
     "disney": [
-      {
-        "title": "Marvel's Spidey and His Amazing Friends",
-        "subtitle": "A Snow Day for Aunt May; Hanukkah Heist",
-        "start": "2026-12-18T19:30:00Z",
-        "stop": "2026-12-18T20:00:00Z"
-      },
-      {
-        "title": "Bluey",
-        "subtitle": "Verandah Santa",
-        "start": "2026-12-18T20:00:00Z",
-        "stop": "2026-12-18T20:10:00Z"
-      },
-      {
-        "title": "Cars",
-        "subtitle": "",
-        "start": "2026-12-18T20:10:00Z",
-        "stop": "2026-12-18T22:10:00Z"
-      },
       {
         "title": "Big Hero 6",
         "subtitle": "",
@@ -339,22 +321,22 @@
         "title": "Lilo & Stitch",
         "subtitle": "",
         "start": "2026-12-19T21:30:00Z",
-        "stop": "2026-12-19T23:25:00Z"
+        "stop": "2026-12-19T23:05:00Z"
+      },
+      {
+        "title": "Cars 2",
+        "subtitle": "",
+        "start": "2026-12-19T23:05:00Z",
+        "stop": "2026-12-20T01:00:00Z"
+      },
+      {
+        "title": "Encanto: Sing-Along",
+        "subtitle": "",
+        "start": "2026-12-20T01:00:00Z",
+        "stop": "2026-12-20T02:45:00Z"
       }
     ],
     "nickelodeon": [
-      {
-        "title": "PAW Patrol",
-        "subtitle": "Pups Save a Hum-Kicker; Pups Save the One-Man Band",
-        "start": "2026-12-18T19:30:00Z",
-        "stop": "2026-12-18T20:00:00Z"
-      },
-      {
-        "title": "Despicable Me 2",
-        "subtitle": "",
-        "start": "2026-12-18T20:00:00Z",
-        "stop": "2026-12-18T22:00:00Z"
-      },
       {
         "title": "Despicable Me 3",
         "subtitle": "",
@@ -570,51 +552,15 @@
         "subtitle": "",
         "start": "2026-12-19T21:30:00Z",
         "stop": "2026-12-20T00:00:00Z"
+      },
+      {
+        "title": "Sing 2",
+        "subtitle": "",
+        "start": "2026-12-20T00:00:00Z",
+        "stop": "2026-12-20T02:30:00Z"
       }
     ],
     "nicktoons": [
-      {
-        "title": "SpongeBob SquarePants",
-        "subtitle": "House Sittin' for Sandy; Smoothe Jazz at Bikini Bottom",
-        "start": "2026-12-18T19:40:00Z",
-        "stop": "2026-12-18T20:07:00Z"
-      },
-      {
-        "title": "SpongeBob SquarePants",
-        "subtitle": "Kiss of the Nematode; Brainless Bawn",
-        "start": "2026-12-18T20:07:00Z",
-        "stop": "2026-12-18T20:33:00Z"
-      },
-      {
-        "title": "SpongeBob SquarePants",
-        "subtitle": "Jellyfish Hunter; The Fry Cook Games",
-        "start": "2026-12-18T20:33:00Z",
-        "stop": "2026-12-18T20:59:00Z"
-      },
-      {
-        "title": "SpongeBob SquarePants",
-        "subtitle": "It's a SpongeBob Christmas!",
-        "start": "2026-12-18T20:59:00Z",
-        "stop": "2026-12-18T21:25:00Z"
-      },
-      {
-        "title": "SpongeBob SquarePants",
-        "subtitle": "House Fancy; Krabby Road",
-        "start": "2026-12-18T21:25:00Z",
-        "stop": "2026-12-18T21:51:00Z"
-      },
-      {
-        "title": "SpongeBob SquarePants",
-        "subtitle": "Merry Christmas, Mr Plankton Part 1",
-        "start": "2026-12-18T21:51:00Z",
-        "stop": "2026-12-18T22:43:00Z"
-      },
-      {
-        "title": "SpongeBob SquarePants",
-        "subtitle": "Bubble Troubles; The Way of the Sponge",
-        "start": "2026-12-18T22:43:00Z",
-        "stop": "2026-12-18T23:09:00Z"
-      },
       {
         "title": "SpongeBob SquarePants",
         "subtitle": "Goons on the Moon",
@@ -944,57 +890,51 @@
         "subtitle": "Laundro-Madness; Hog Huntin",
         "start": "2026-12-19T22:43:00Z",
         "stop": "2026-12-19T23:09:00Z"
+      },
+      {
+        "title": "SpongeBob SquarePants",
+        "subtitle": "Patnocchio; ChefBob",
+        "start": "2026-12-19T23:09:00Z",
+        "stop": "2026-12-19T23:35:00Z"
+      },
+      {
+        "title": "SpongeBob SquarePants",
+        "subtitle": "It's a SpongeBob Christmas!",
+        "start": "2026-12-19T23:35:00Z",
+        "stop": "2026-12-20T00:01:00Z"
+      },
+      {
+        "title": "SpongeBob SquarePants",
+        "subtitle": "SpongeBob SquarePants vs. The Big One",
+        "start": "2026-12-20T00:01:00Z",
+        "stop": "2026-12-20T00:28:00Z"
+      },
+      {
+        "title": "SpongeBob SquarePants",
+        "subtitle": "Krab Borg!; Rock-a-Bye Bivalve",
+        "start": "2026-12-20T00:28:00Z",
+        "stop": "2026-12-20T00:54:00Z"
+      },
+      {
+        "title": "SpongeBob SquarePants",
+        "subtitle": "Sandy's Country Christmas",
+        "start": "2026-12-20T00:54:00Z",
+        "stop": "2026-12-20T01:20:00Z"
+      },
+      {
+        "title": "SpongeBob SquarePants",
+        "subtitle": "The Good Krabby Name; Move It or Lose It",
+        "start": "2026-12-20T01:20:00Z",
+        "stop": "2026-12-20T01:46:00Z"
+      },
+      {
+        "title": "SpongeBob SquarePants",
+        "subtitle": "Frozen Face Off",
+        "start": "2026-12-20T01:46:00Z",
+        "stop": "2026-12-20T02:12:00Z"
       }
     ],
     "teenick": [
-      {
-        "title": "Henry Danger",
-        "subtitle": "Holiday Punch",
-        "start": "2026-12-18T19:22:00Z",
-        "stop": "2026-12-18T19:49:00Z"
-      },
-      {
-        "title": "Henry Danger",
-        "subtitle": "Love Bytes",
-        "start": "2026-12-18T19:49:00Z",
-        "stop": "2026-12-18T20:15:00Z"
-      },
-      {
-        "title": "Henry Danger",
-        "subtitle": "License to Fly",
-        "start": "2026-12-18T20:15:00Z",
-        "stop": "2026-12-18T20:42:00Z"
-      },
-      {
-        "title": "Henry Danger",
-        "subtitle": "Rumblr",
-        "start": "2026-12-18T20:42:00Z",
-        "stop": "2026-12-18T21:08:00Z"
-      },
-      {
-        "title": "Henry Danger",
-        "subtitle": "Henry the Man-Beast",
-        "start": "2026-12-18T21:08:00Z",
-        "stop": "2026-12-18T21:34:00Z"
-      },
-      {
-        "title": "Henry Danger",
-        "subtitle": "Visible Brad",
-        "start": "2026-12-18T21:34:00Z",
-        "stop": "2026-12-18T22:01:00Z"
-      },
-      {
-        "title": "The Thundermans",
-        "subtitle": "No Country for Old Mentors",
-        "start": "2026-12-18T22:01:00Z",
-        "stop": "2026-12-18T22:28:00Z"
-      },
-      {
-        "title": "The Thundermans",
-        "subtitle": "Evil Never Sleeps",
-        "start": "2026-12-18T22:28:00Z",
-        "stop": "2026-12-18T22:54:00Z"
-      },
       {
         "title": "The Thundermans",
         "subtitle": "Why You Buggin'?",
@@ -1306,51 +1246,57 @@
         "subtitle": "Flabber Gassed",
         "start": "2026-12-19T22:28:00Z",
         "stop": "2026-12-19T22:54:00Z"
+      },
+      {
+        "title": "Henry Danger",
+        "subtitle": "Rubber Duck",
+        "start": "2026-12-19T22:54:00Z",
+        "stop": "2026-12-19T23:21:00Z"
+      },
+      {
+        "title": "Henry Danger",
+        "subtitle": "Captain Man-kini",
+        "start": "2026-12-19T23:21:00Z",
+        "stop": "2026-12-19T23:48:00Z"
+      },
+      {
+        "title": "Henry Danger",
+        "subtitle": "Dodging Danger",
+        "start": "2026-12-19T23:48:00Z",
+        "stop": "2026-12-20T00:15:00Z"
+      },
+      {
+        "title": "Henry Danger",
+        "subtitle": "Kid Grounded",
+        "start": "2026-12-20T00:15:00Z",
+        "stop": "2026-12-20T00:42:00Z"
+      },
+      {
+        "title": "Henry Danger",
+        "subtitle": "Christmas Danger",
+        "start": "2026-12-20T00:42:00Z",
+        "stop": "2026-12-20T01:09:00Z"
+      },
+      {
+        "title": "Henry Danger",
+        "subtitle": "I Dream of Danger",
+        "start": "2026-12-20T01:09:00Z",
+        "stop": "2026-12-20T01:36:00Z"
+      },
+      {
+        "title": "Henry Danger",
+        "subtitle": "Henry & the Woodpeckers",
+        "start": "2026-12-20T01:36:00Z",
+        "stop": "2026-12-20T02:03:00Z"
+      },
+      {
+        "title": "The Loud House",
+        "subtitle": "Ship Wreckers; Writer's Retreat",
+        "start": "2026-12-20T02:03:00Z",
+        "stop": "2026-12-20T02:30:00Z"
       }
     ],
     "trutv": [
-      {
-        "title": "Impractical Jokers",
-        "subtitle": "Well..",
-        "start": "2026-12-18T19:30:00Z",
-        "stop": "2026-12-18T20:00:00Z"
-      },
-      {
-        "title": "Impractical Jokers",
-        "subtitle": "The Prize Fighter",
-        "start": "2026-12-18T20:00:00Z",
-        "stop": "2026-12-18T20:30:00Z"
-      },
-      {
-        "title": "Impractical Jokers",
-        "subtitle": "Urine Trouble",
-        "start": "2026-12-18T20:30:00Z",
-        "stop": "2026-12-18T21:00:00Z"
-      },
-      {
-        "title": "Impractical Jokers",
-        "subtitle": "Irritable Vowel Syndrome",
-        "start": "2026-12-18T21:00:00Z",
-        "stop": "2026-12-18T21:30:00Z"
-      },
-      {
-        "title": "Impractical Jokers",
-        "subtitle": "Bad Carma",
-        "start": "2026-12-18T21:30:00Z",
-        "stop": "2026-12-18T22:00:00Z"
-      },
-      {
-        "title": "Impractical Jokers",
-        "subtitle": "Fast Feud",
-        "start": "2026-12-18T22:00:00Z",
-        "stop": "2026-12-18T22:30:00Z"
-      },
-      {
-        "title": "Impractical Jokers",
-        "subtitle": "Toll Booth Corrector",
-        "start": "2026-12-18T22:30:00Z",
-        "stop": "2026-12-18T23:00:00Z"
-      },
       {
         "title": "Impractical Jokers",
         "subtitle": "The Paternity Test",
@@ -1512,69 +1458,21 @@
         "subtitle": "",
         "start": "2026-12-19T20:30:00Z",
         "stop": "2026-12-20T00:00:00Z"
+      },
+      {
+        "title": "College Football Playoff Studio",
+        "subtitle": "",
+        "start": "2026-12-20T00:00:00Z",
+        "stop": "2026-12-20T00:30:00Z"
+      },
+      {
+        "title": "Live: College Football",
+        "subtitle": "",
+        "start": "2026-12-20T00:30:00Z",
+        "stop": "2026-12-20T04:00:00Z"
       }
     ],
     "cartoonnetwork": [
-      {
-        "title": "The Amazing World of Gumball",
-        "subtitle": "The Awkwardness",
-        "start": "2026-12-18T19:45:00Z",
-        "stop": "2026-12-18T20:00:00Z"
-      },
-      {
-        "title": "The Amazing World of Gumball",
-        "subtitle": "The Nest",
-        "start": "2026-12-18T20:00:00Z",
-        "stop": "2026-12-18T20:15:00Z"
-      },
-      {
-        "title": "The Amazing World of Gumball",
-        "subtitle": "The Points",
-        "start": "2026-12-18T20:15:00Z",
-        "stop": "2026-12-18T20:30:00Z"
-      },
-      {
-        "title": "The Amazing World of Gumball",
-        "subtitle": "The Bus",
-        "start": "2026-12-18T20:30:00Z",
-        "stop": "2026-12-18T20:45:00Z"
-      },
-      {
-        "title": "The Amazing World of Gumball",
-        "subtitle": "The Authority",
-        "start": "2026-12-18T20:45:00Z",
-        "stop": "2026-12-18T21:00:00Z"
-      },
-      {
-        "title": "Regular Show",
-        "subtitle": "Christmas in Space",
-        "start": "2026-12-18T21:00:00Z",
-        "stop": "2026-12-18T21:30:00Z"
-      },
-      {
-        "title": "Regular Show",
-        "subtitle": "Snow Tubing",
-        "start": "2026-12-18T21:30:00Z",
-        "stop": "2026-12-18T21:45:00Z"
-      },
-      {
-        "title": "Regular Show: The Lost Tapes",
-        "subtitle": "Blade Games",
-        "start": "2026-12-18T21:45:00Z",
-        "stop": "2026-12-18T22:00:00Z"
-      },
-      {
-        "title": "Courage the Cowardly Dog",
-        "subtitle": "Courage the Fly; Katz Kandy",
-        "start": "2026-12-18T22:00:00Z",
-        "stop": "2026-12-18T22:30:00Z"
-      },
-      {
-        "title": "Courage the Cowardly Dog",
-        "subtitle": "Nowhere TV; Mega Muriel the Magnificent",
-        "start": "2026-12-18T22:30:00Z",
-        "stop": "2026-12-18T23:00:00Z"
-      },
       {
         "title": "Bob's Burgers",
         "subtitle": "Driving Miss Ragey",
@@ -1970,51 +1868,51 @@
         "subtitle": "Bob Day Afternoon",
         "start": "2026-12-19T22:30:00Z",
         "stop": "2026-12-19T23:00:00Z"
+      },
+      {
+        "title": "Bob's Burgers",
+        "subtitle": "Synchronized Swimming",
+        "start": "2026-12-19T23:00:00Z",
+        "stop": "2026-12-19T23:30:00Z"
+      },
+      {
+        "title": "Bob's Burgers",
+        "subtitle": "Burgerboss",
+        "start": "2026-12-19T23:30:00Z",
+        "stop": "2026-12-20T00:00:00Z"
+      },
+      {
+        "title": "Bob's Burgers",
+        "subtitle": "Nice-Capades",
+        "start": "2026-12-20T00:00:00Z",
+        "stop": "2026-12-20T00:30:00Z"
+      },
+      {
+        "title": "Family Guy",
+        "subtitle": "How the Griffin Stole Christmas",
+        "start": "2026-12-20T00:30:00Z",
+        "stop": "2026-12-20T01:00:00Z"
+      },
+      {
+        "title": "Family Guy",
+        "subtitle": "Brian Writes a Bestseller",
+        "start": "2026-12-20T01:00:00Z",
+        "stop": "2026-12-20T01:30:00Z"
+      },
+      {
+        "title": "Family Guy",
+        "subtitle": "New Kidney in Town",
+        "start": "2026-12-20T01:30:00Z",
+        "stop": "2026-12-20T02:00:00Z"
+      },
+      {
+        "title": "Family Guy",
+        "subtitle": "And I'm Joyce Kinney",
+        "start": "2026-12-20T02:00:00Z",
+        "stop": "2026-12-20T02:30:00Z"
       }
     ],
     "disneyxd": [
-      {
-        "title": "The Avengers: Earth's Mightiest Heroes!",
-        "subtitle": "Hail, Hydra!",
-        "start": "2026-12-18T19:30:00Z",
-        "stop": "2026-12-18T20:00:00Z"
-      },
-      {
-        "title": "The Avengers: Earth's Mightiest Heroes!",
-        "subtitle": "Ultron-5",
-        "start": "2026-12-18T20:00:00Z",
-        "stop": "2026-12-18T20:30:00Z"
-      },
-      {
-        "title": "The Avengers: Earth's Mightiest Heroes!",
-        "subtitle": "The Ultron Imperative",
-        "start": "2026-12-18T20:30:00Z",
-        "stop": "2026-12-18T21:00:00Z"
-      },
-      {
-        "title": "The Avengers: Earth's Mightiest Heroes!",
-        "subtitle": "This Hostage Earth",
-        "start": "2026-12-18T21:00:00Z",
-        "stop": "2026-12-18T21:30:00Z"
-      },
-      {
-        "title": "The Avengers: Earth's Mightiest Heroes!",
-        "subtitle": "The Fall of Asgard",
-        "start": "2026-12-18T21:30:00Z",
-        "stop": "2026-12-18T22:00:00Z"
-      },
-      {
-        "title": "The Avengers: Earth's Mightiest Heroes!",
-        "subtitle": "A Day Unlike Any Other",
-        "start": "2026-12-18T22:00:00Z",
-        "stop": "2026-12-18T22:30:00Z"
-      },
-      {
-        "title": "The Avengers: Earth's Mightiest Heroes!",
-        "subtitle": "The Private War of Doctor Doom",
-        "start": "2026-12-18T22:30:00Z",
-        "stop": "2026-12-18T23:00:00Z"
-      },
       {
         "title": "The Avengers: Earth's Mightiest Heroes!",
         "subtitle": "Alone Against A.I.M",
@@ -2302,6 +2200,48 @@
         "subtitle": "Dragon Fever",
         "start": "2026-12-19T22:30:00Z",
         "stop": "2026-12-19T23:00:00Z"
+      },
+      {
+        "title": "Dragon Striker",
+        "subtitle": "Dragon Within, The",
+        "start": "2026-12-19T23:00:00Z",
+        "stop": "2026-12-19T23:30:00Z"
+      },
+      {
+        "title": "Dragon Striker",
+        "subtitle": "Leech, The",
+        "start": "2026-12-19T23:30:00Z",
+        "stop": "2026-12-20T00:00:00Z"
+      },
+      {
+        "title": "Ice Age: A Mammoth Christmas",
+        "subtitle": "",
+        "start": "2026-12-20T00:00:00Z",
+        "stop": "2026-12-20T00:30:00Z"
+      },
+      {
+        "title": "Kim Possible",
+        "subtitle": "Royal Pain",
+        "start": "2026-12-20T00:30:00Z",
+        "stop": "2026-12-20T01:00:00Z"
+      },
+      {
+        "title": "Kim Possible",
+        "subtitle": "Coach Possible",
+        "start": "2026-12-20T01:00:00Z",
+        "stop": "2026-12-20T01:30:00Z"
+      },
+      {
+        "title": "Kim Possible",
+        "subtitle": "Pain King vs. Cleopatra",
+        "start": "2026-12-20T01:30:00Z",
+        "stop": "2026-12-20T02:00:00Z"
+      },
+      {
+        "title": "Kim Possible",
+        "subtitle": "Monkey Fist Strikes",
+        "start": "2026-12-20T02:00:00Z",
+        "stop": "2026-12-20T02:30:00Z"
       }
     ],
     "bencentral": []
